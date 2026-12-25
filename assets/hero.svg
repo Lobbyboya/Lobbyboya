@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
   <title id="title">Renan Leitão · Lobbyboy</title>
-  <desc id="desc">Hotel bellhop in a lilac uniform, winking and making a V sign with a white glove. The Lobbyboy sign shines over a waterfront with palm trees at dusk. Fortaleza, Brazil. IT, Linux, desktop apps and utilities. Support and ERP. Portuguese and C1 English. Windows and Linux.</desc>
+  <desc id="desc">Lobbyboy, a bellhop in lilac, winks over the Fortaleza skyline.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#19122f"/><stop offset=".5" stop-color="#392468"/><stop offset=".8" stop-color="#9455c9"/><stop offset="1" stop-color="#ff92c7"/>
@@ -49,7 +49,10 @@
         @keyframes glow { 0%, 100% { opacity: 1 } 50% { opacity: .48 } }
       }
     </style>
+    <clipPath id="frame"><rect width="1200" height="360" rx="42"/></clipPath>
   </defs>
+  <g clip-path="url(#frame)">
+  <g transform="scale(1 .9)">
   <!-- Waterfront -->
   <path fill="url(#sky)" d="M0 0h1200v400H0z"/>
   <path fill="url(#dots)" opacity=".2" d="M0 0h385L0 178ZM395 338 1200 0v350H395Z"/>
@@ -78,11 +81,12 @@
     <use xlink:href="#palm" transform="translate(1185 267) rotate(10)"/>
   </g>
   <path fill="url(#veil)" d="M0 0h780v400H0z"/>
+  </g>
   <!-- Signature -->
-  <g transform="translate(-6 25) scale(.68)"><g transform="translate(76 75) rotate(-4 310 112)">
+  <g transform="translate(6 4) scale(.96)"><g transform="translate(76 75) rotate(-4 310 112)">
     <g transform="translate(37 -3)">
       <path fill="#c2ffa4" d="M1 -6h351l-13 50H-12Z"/>
-      <text x="169" y="34" fill="#221938" font-family="monospace" font-weight="bold" text-anchor="middle" font-size="35" letter-spacing="4">RENAN LEITÃO</text>
+      <text x="169" y="34" fill="#221938" font-family="monospace" font-weight="bold" text-anchor="middle" font-size="35" letter-spacing="10">FORTALEZA</text>
       <g fill="#ff91ce">
         <use xlink:href="#heart" x="374" y="8"/><use xlink:href="#heart" x="414" y="8"/><use xlink:href="#heart" x="454" y="8"/>
       </g>
@@ -101,30 +105,7 @@
     <use xlink:href="#glint" fill="#fff" transform="translate(627 1) scale(.48)"/>
   </g>
   </g>
-  <!-- Info -->
-  <g font-family="monospace" font-weight="bold">
-    <rect x="40" y="16" width="318" height="38" rx="19" fill="#19122f" stroke="#b49afa" stroke-width="2"/>
-    <circle class="star" cx="61" cy="35" r="6" fill="#c2ffa4"/>
-    <text x="78" y="41" fill="#fff6f6" font-size="18" textLength="262" lengthAdjust="spacingAndGlyphs">ONLINE // FORTALEZA · BR</text>
-    <text x="40" y="266" fill="#fff6f6" font-family="Arial, Helvetica, sans-serif" font-size="27" textLength="440" lengthAdjust="spacingAndGlyphs">IT · Linux · Desktop Apps &amp; Utilities</text>
-    <g transform="translate(40 285)">
-      <rect width="199" height="42" rx="11" fill="#19122f" stroke="#c2ffa4" stroke-width="2.5"/>
-      <path d="M15 14l8 7-8 7M26 29h9" fill="none" stroke="#c2ffa4" stroke-width="3"/>
-      <text x="42" y="27.5" fill="#c2ffa4" font-size="18" textLength="143" lengthAdjust="spacingAndGlyphs">SUPPORT &amp; ERP</text>
-    </g>
-    <g transform="translate(251 285)">
-      <rect width="210" height="42" rx="11" fill="#19122f" stroke="#d6c4ff" stroke-width="2.5"/>
-      <use xlink:href="#glint" fill="#d6c4ff" transform="translate(24 21) scale(.4)"/>
-      <text x="42" y="27.5" fill="#d6c4ff" font-size="18" textLength="154" lengthAdjust="spacingAndGlyphs">LINUX / OMARCHY</text>
-    </g>
-    <g transform="translate(473 285)">
-      <rect width="180" height="42" rx="11" fill="#19122f" stroke="#ff91ce" stroke-width="2.5"/>
-      <path d="M21 28V13l11-3v14" fill="none" stroke="#ff91ce" stroke-width="3"/><circle cx="18" cy="28" r="4" fill="#ff91ce"/><circle cx="29" cy="25" r="4" fill="#ff91ce"/>
-      <text x="42" y="27.5" fill="#ff91ce" font-size="18" textLength="124" lengthAdjust="spacingAndGlyphs">DESKTOP APPS</text>
-    </g>
-    <path fill="#c2ffa4" d="M46 354h16l-7 14H39z"/><path fill="#b49afa" d="M68 354h16l-7 14H61z"/><path fill="#ff91ce" d="M90 354h16l-7 14H83z"/>
-    <text x="120" y="368" fill="#e6dcff" font-size="18" textLength="330" lengthAdjust="spacingAndGlyphs">PT-BR · EN (C1) // WIN + LINUX</text>
-  </g>
+  <g transform="translate(75 0) scale(.91)">
   <!-- Bellhop uniform -->
   <g stroke="#1b132f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
     <path fill="#8461dc" d="M735 428Q747 359 815 341L886 314L980 311Q1100 304 1137 428Z"/>
@@ -212,4 +193,6 @@
     <use xlink:href="#glint" transform="translate(677 319) scale(.87)"/>
   </g>
   <path fill="none" stroke="#c2ffa4" stroke-linecap="round" stroke-width="6" d="M711 216l-13-13M729 208l-5-20M748 209l6-14"/>
+  </g>
+  </g>
 </svg>
