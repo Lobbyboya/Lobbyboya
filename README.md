@@ -1,45 +1,70 @@
+<p align="center">
+<picture>
+<source media="(max-width: 540px)" srcset="assets/hero-mobile.svg">
+<img src="assets/hero.svg" width="100%" alt="Pixel-art hotel reception at night. Lobbyboy, the bellhop, winks and makes a peace sign behind the front desk. Renan Leitão, Fortaleza, Brazil. IT Support, Help Desk, Customer Success.">
+</picture>
+</p>
+
 # Renan Leitão
 
-**Seeking entry-level IT Support, Help Desk or Customer Success roles**  
-[LinkedIn](https://www.linkedin.com/in/renanleitao-ti/) · [joserenanleitao@gmail.com](mailto:joserenanleitao@gmail.com)
+**IT Support · Help Desk · Customer Success**<br>
+Fortaleza, Brazil · Portuguese and advanced English (C1)
 
-<p align="center"><img src="assets/hero.svg" width="800" alt="Lobbyboy, a winking anime bellhop, flashes a peace sign over the Fortaleza waterfront."></p>
+**[LinkedIn](https://www.linkedin.com/in/renanleitao-ti/)** · **[joserenanleitao@gmail.com](mailto:joserenanleitao@gmail.com)**
 
-I spent about **8 years in retail**. When the system, the checkout or the product records broke, the store turned to me. I administered **SysPDV**, a retail ERP, and explained systems to non-technical people in plain language.
+I'm looking for an entry-level IT role in **Tier 1 Support/Help Desk** or **Customer Success**. For about 8 years in retail, I was the person the store turned to when the system, the checkout or the product records broke. I'm also the **CEO of The Lobby**, the software house I'm starting.
 
-I’m based in Fortaleza, Brazil, and speak Portuguese and English (C1). I use Windows and Linux daily and have a degree in Systems Analysis and Development.
+## At the front desk
 
-## Support in practice
+Three common complaints, and what my [IT Support Toolkit](https://github.com/Lobbyboya/suporte-ti-toolkit) says to check:
+
+<table>
+  <tr>
+    <td width="56"><img src="assets/ticket-barcode.svg" width="56" alt="Barcode"></td>
+    <td><b>"I scan one product and another one shows up."</b><br>Two products share a barcode. In the sample database, it's the beans and the soybean oil. <a href="https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/sql/queries.sql#L19-L25">See the SQL query</a></td>
+  </tr>
+  <tr>
+    <td width="56"><img src="assets/ticket-printer.svg" width="56" alt="Printer"></td>
+    <td><b>"I hit print and nothing comes out."</b><br>Usually a document stuck in the queue. Before clearing it, warn people they'll have to print again. <a href="https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/kb/002-printer-not-printing.md">See the guide</a></td>
+  </tr>
+  <tr>
+    <td width="56"><img src="assets/ticket-internet.svg" width="56" alt="Router with no connection"></td>
+    <td><b>"My internet is down."</b><br>Just this machine, or the whole store? If it's everyone, the problem isn't the computer. <a href="https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/kb/001-no-internet.md">See the steps</a></td>
+  </tr>
+</table>
+
+**I also bring:**
+
+- **Patience:** years of explaining systems to non-technical people, without jargon.
+- **SysPDV:** I administered this retail ERP alongside the store's administrative management.
+- **Technical background:** a degree in Systems Analysis and Development, and daily use of Windows and Linux.
+
+## My apps, one per room
+
+Open a door to see the project.
 
 <p align="center">
-  <a href="https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/sql/queries.sql#L19-L25"><img src="assets/barcode.svg" width="397" alt="Beans scan as oil? See the SQL query that finds the shared barcode in my sample database."></a>
-  <a href="https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/kb/002-printer-not-printing.md"><img src="assets/printer.svg" width="397" alt="Nothing prints? Open the print queue guide. Warn users they’ll need to reprint before clearing the queue."></a>
+  <a href="https://github.com/Lobbyboya/thonkytype"><img src="assets/room-101-thonkytype.svg" width="414" alt="Room 101: Thonkytype makes any keyboard sound mechanical. Windows, macOS and Linux."></a>
+  <a href="https://github.com/Lobbyboya/creamyscroller"><img src="assets/room-102-creamyscroller.svg" width="414" alt="Room 102: Creamyscroller gives a regular mouse wheel smooth, macOS-style scrolling. Windows and Linux."></a>
+  <a href="https://github.com/Lobbyboya/garimpo"><img src="assets/room-201-garimpo.svg" width="414" alt="Room 201: Garimpo suggests new artists based on what you already listen to. Windows and Linux."></a>
+  <a href="https://github.com/Lobbyboya/meu-mundo-kdrama"><img src="assets/room-202-meu-mundo-kdrama.svg" width="414" alt="Room 202: Meu Mundo K-Drama remembers which episode you stopped at in every K-drama. Android 8 or later."></a>
 </p>
 
-**“My internet is down.”** The first question to ask is [“One computer or the whole store?”](https://github.com/Lobbyboya/suporte-ti-toolkit/blob/main/kb/001-no-internet.md) See all three examples in my [IT Support Toolkit](https://github.com/Lobbyboya/suporte-ti-toolkit).
+**Take the key (downloads):**
 
-## My apps
+- **Thonkytype** makes any keyboard sound mechanical: [Windows, macOS and Linux](https://github.com/Lobbyboya/thonkytype/releases/latest)
+- **Creamyscroller** gives a regular mouse wheel smooth, macOS-style scrolling: [Windows and Linux](https://github.com/Lobbyboya/creamyscroller/releases/latest)
+- **Garimpo** suggests new artists based on what you already listen to: [Windows and Linux](https://github.com/Lobbyboya/garimpo/releases/latest)
+- **Meu Mundo K-Drama** remembers which episode you stopped at in every K-drama: [Android 8+](https://github.com/Lobbyboya/meu-mundo-kdrama/releases/latest)
 
-I’m the CEO of **The Lobby**, the software house I’m starting. Each card opens the latest release.
+## Open source
 
-<p align="center">
-  <a href="https://github.com/Lobbyboya/thonkytype/releases/latest"><img src="assets/thonkytype.svg" width="397" alt="Download Thonkytype for Windows, macOS and Linux. Make any keyboard sound mechanical."></a>
-  <a href="https://github.com/Lobbyboya/creamyscroller/releases/latest"><img src="assets/creamyscroller.svg" width="397" alt="Download Creamyscroller for Windows and Linux. Give your mouse wheel smooth scrolling."></a>
-  <a href="https://github.com/Lobbyboya/garimpo/releases/latest"><img src="assets/garimpo.svg" width="397" alt="Download Garimpo for Windows and Linux. Find new artists based on what you listen to."></a>
-  <a href="https://github.com/Lobbyboya/meu-mundo-kdrama/releases/latest"><img src="assets/kdrama.svg" width="397" alt="Download Meu Mundo K-Drama for Android 8+. Keep track of your last episode in each series."></a>
-</p>
-
-**Source code** · [Thonkytype](https://github.com/Lobbyboya/thonkytype) · [Creamyscroller](https://github.com/Lobbyboya/creamyscroller) · [Garimpo](https://github.com/Lobbyboya/garimpo) · [Meu Mundo K-Drama](https://github.com/Lobbyboya/meu-mundo-kdrama)
-
-**Open source** · I [fixed archived notifications](https://github.com/jankeesvw/omarchy-notification-center/pull/57) in Omarchy so clicking one opens the app even when it’s only in the system tray.
-
-<details>
-<summary><strong>Widgets for Omarchy (Linux)</strong></summary>
-
-- [lid-awake](https://github.com/Lobbyboya/omarchy-lid-awake) keeps your laptop awake with the lid closed.
-- [ai-tokens](https://github.com/Lobbyboya/omarchy-ai-tokens) shows how much you use each AI.
-- [agent-priority](https://github.com/Lobbyboya/omarchy-agent-priority) lets you choose which AI agent opens first (fork, in beta).
-
-</details>
+- **Fix in someone else's project:** clicking an archived notification did nothing if the app was only in the tray, like Telegram. Now it opens the app. [See PR #57](https://github.com/jankeesvw/omarchy-notification-center/pull/57)
+- **Widgets for Omarchy (Linux):** [lid-awake](https://github.com/Lobbyboya/omarchy-lid-awake) lets you close the lid without suspending the laptop, [ai-tokens](https://github.com/Lobbyboya/omarchy-ai-tokens) shows how much you use each AI, and [agent-priority](https://github.com/Lobbyboya/omarchy-agent-priority) lets you choose which AI agent opens first (fork, in beta).
 
 I build with AI assistance, and the commits show where.
+
+<p align="center">
+  <a href="mailto:joserenanleitao@gmail.com"><img src="assets/bell-email.svg" width="414" alt="Ring the bell: email Renan"></a>
+  <a href="https://www.linkedin.com/in/renanleitao-ti/"><img src="assets/guestbook-linkedin.svg" width="414" alt="Guest book: LinkedIn"></a>
+</p>
