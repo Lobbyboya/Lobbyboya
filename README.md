@@ -10,7 +10,7 @@
 **IT Support · Help Desk · Customer Success**<br>
 Fortaleza, Brazil · Portuguese and advanced English (C1)
 
-**[LinkedIn](https://www.linkedin.com/in/renanleitao-ti/)** · **[joserenanleitao@gmail.com](mailto:joserenanleitao@gmail.com)**
+**[Visit my website](https://lobbyboya.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/renanleitao-ti/)** · **[joserenanleitao@gmail.com](mailto:joserenanleitao@gmail.com)**
 
 I'm looking for an entry-level IT role in **Tier 1 Support/Help Desk** or **Customer Success**. For about 8 years in retail, I was the person the store turned to when the system, the checkout or the product records broke. I'm also the **CEO of The Lobby**, the software house I'm starting.
 
