@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-<source media="(max-width: 540px)" srcset="assets/hero-mobile.svg">
-<img src="assets/hero.svg" width="100%" alt="Pixel-art hotel reception at night. Lobbyboy, the bellhop, winks and makes a peace sign behind the front desk. Renan Leitão, Fortaleza, Brazil. IT Support, Help Desk, Customer Success.">
+<source media="(max-width: 540px)" srcset="assets/hotel-hero-mobile.svg">
+<img src="assets/hotel-hero.svg" width="100%" alt="Pixel-art hotel reception at night. Lobbyboy, the bellhop, winks and makes a peace sign behind the front desk. Renan Leitão, Fortaleza, Brazil. IT Support, Help Desk, Customer Success.">
 </picture>
 </p>
 
