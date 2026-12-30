@@ -5,6 +5,13 @@
 </picture>
 </p>
 
+<p align="center">
+<picture>
+<source media="(max-width: 540px)" srcset="assets/hotel-heatmap-mobile.svg">
+<img src="assets/hotel-heatmap.svg" width="100%" alt="Night Shift: a pixel-art hotel facade showing my GitHub contributions from the last year, one window per day.">
+</picture>
+</p>
+
 # Renan Leitão
 
 **IT Support · Help Desk · Customer Success**<br>
@@ -56,15 +63,6 @@ Open a door to see the project.
 - **Creamyscroller** gives a regular mouse wheel smooth, macOS-style scrolling: [Windows and Linux](https://github.com/Lobbyboya/creamyscroller/releases/latest)
 - **Garimpo** suggests new artists based on what you already listen to: [Windows and Linux](https://github.com/Lobbyboya/garimpo/releases/latest)
 - **Meu Mundo K-Drama** remembers which episode you stopped at in every K-drama: [Android 8+](https://github.com/Lobbyboya/meu-mundo-kdrama/releases/latest)
-
-## The night shift
-
-<p align="center">
-<picture>
-<source media="(max-width: 540px)" srcset="assets/hotel-heatmap-mobile.svg">
-<img src="assets/hotel-heatmap.svg" width="100%" alt="Night Shift: a pixel-art hotel facade showing my GitHub contributions from the last year, one window per day.">
-</picture>
-</p>
 
 ## Open source
 
